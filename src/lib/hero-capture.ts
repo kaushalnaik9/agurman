@@ -4,10 +4,10 @@ export function nextCapture(count: number): number {
 }
 
 /** Seconds into the opening at which the photographer clicks. */
-export const CLICK_TIMES = [1.1, 2.3, 3.5, 4.7] as const;
+export const CLICK_TIMES = [0.75, 1.75, 2.75, 3.75] as const;
 
 /** Seconds from page load until the final hero has settled. */
-export const HERO_INTRO_SECONDS = 7;
+export const HERO_INTRO_SECONDS = 5;
 
 /** The opening plays once per browser session, and never for visitors who prefer reduced motion. */
 export function shouldPlayIntro(seenThisSession: boolean, reducedMotion: boolean): boolean {

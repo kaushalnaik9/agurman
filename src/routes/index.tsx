@@ -113,7 +113,7 @@ function Index() {
     gsap.set(visual, { x: centre(hero).x - centre(visual).x, scale: openingScale });
     gsap.set(copy, { autoAlpha: 0, y: 26 });
     tl.fromTo(q(".lens-portrait"), { autoAlpha: 0, scale: 0.94 }, { autoAlpha: 1, scale: 1, duration: 1, ease: "power2.out" }, 0);
-    tl.fromTo(lens, { autoAlpha: 0, scale: 1.5 }, { autoAlpha: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 0.45);
+    tl.fromTo(lens, { autoAlpha: 0, scale: 1.5 }, { autoAlpha: 1, scale: 1, duration: 0.4, ease: "power2.out" }, 0.05);
 
     q(".lens-shot").forEach((shot, i) => {
       const at = CLICK_TIMES[i];
@@ -143,7 +143,7 @@ function Index() {
         .fromTo(shot, { autoAlpha: 0, x, y, scale: 0.15 }, { autoAlpha: 1, x: 0, y: 0, scale: 1, duration: 0.85, ease: "power3.out" }, at + 0.03);
     });
 
-    const end = HERO_INTRO_SECONDS - 1.25;
+    const end = HERO_INTRO_SECONDS - 1;
     tl.to(visual, { x: 0, scale: 1, duration: 0.9, ease: "power3.inOut" }, end).to(
       copy,
       { autoAlpha: 1, y: 0, duration: 0.6, stagger: 0.08, ease: "power2.out" },
