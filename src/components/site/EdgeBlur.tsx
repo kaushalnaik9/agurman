@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
-const LAYERS = 8;
-const MAX_BLUR = 22;
+const LAYERS = 3;
+const MAX_BLUR = 14;
 const FADE = 87;
 
 /** Progressive depth blur along the top or bottom edge of the window; steps aside over full-screen scenes (and the footer at the bottom). */

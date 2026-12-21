@@ -264,7 +264,7 @@ function Index() {
               >
                 <span className="shot-move">
                   <span className="shot-float">
-                    <img src={photo.src} alt={photo.alt} width={1000} height={1500} fetchPriority="low" />
+                    <img src={photo.frame ?? photo.src} alt={photo.alt} width={1000} height={1500} fetchPriority="low" decoding="async" />
                   </span>
                 </span>
               </button>

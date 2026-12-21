@@ -15,6 +15,8 @@ import openingFirst from "@/assets/fashion-gold-orange.png.asset.json";
 import openingSecond from "@/assets/portrait-veil.png.asset.json";
 import openingThird from "@/assets/swimwear-floral.jpg.asset.json";
 import openingFourth from "@/assets/swimwear-portrait.jpg.asset.json";
+import openingThirdFrame from "@/assets/swimwear-floral-frame.webp.asset.json";
+import openingFourthFrame from "@/assets/swimwear-portrait-frame.webp.asset.json";
 
 import portfolioNight from "@/assets/portfolio-night-portrait.png.asset.json";
 import portfolioCloister from "@/assets/portfolio-cloister-gown.png.asset.json";
@@ -44,7 +46,8 @@ export const CONTACT = {
   linkedin: "https://www.linkedin.com/in/alexandergurman/",
 } as const;
 
-export type Photo = { src: string; title: string; category: string; alt: string };
+/** `frame`: optional 2:3 crop for the hero print frames, when the full photo has another shape. */
+export type Photo = { src: string; frame?: string; title: string; category: string; alt: string };
 
 export const PHOTOS: Photo[] = [
   { src: goldCouture.url, title: "Gold Couture", category: "Fashion", alt: "Two models in gold and orange couture at a glowing onyx bar" },
@@ -63,8 +66,8 @@ export const PHOTOS: Photo[] = [
 export const INTRO_SHOTS: Photo[] = [
   { src: openingFirst.url, title: "Fashion in Gold", category: "Fashion", alt: "Two models wearing gold and orange beside an illuminated bar" },
   { src: openingSecond.url, title: "Behind the Veil", category: "Portrait", alt: "Portrait of a woman under a sheer veil with lace gloves" },
-  { src: openingThird.url, title: "Floral Swimwear", category: "Fashion", alt: "Model wearing pink-trimmed blue floral swimwear" },
-  { src: openingFourth.url, title: "Swimwear Portrait", category: "Fashion", alt: "Smiling curly-haired model wearing pink and blue swimwear" },
+  { src: openingThird.url, frame: openingThirdFrame.url, title: "Floral Swimwear", category: "Fashion", alt: "Model wearing pink-trimmed blue floral swimwear" },
+  { src: openingFourth.url, frame: openingFourthFrame.url, title: "Swimwear Portrait", category: "Fashion", alt: "Smiling curly-haired model wearing pink and blue swimwear" },
 ];
 
 export type PortfolioPhoto = Photo & { width: number; height: number };
