@@ -1,0 +1,7 @@
+# Netlify build settings for the AGURMAN website (TanStack Start + Nitro "netlify" preset, set in vite.config.ts).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

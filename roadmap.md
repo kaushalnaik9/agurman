@@ -1,0 +1,29 @@
+# Current tasks
+- Complete: Selected Work is dark by default, turns back when scrolling up from below, has no Continue Exploring; footer name glows golden yellow on hover.
+- Complete: Selected Work starts at photo 01, stops at 09, releases page scroll at both ends, and uses site-matched Inter/white/charcoal/champagne text; all nine photos and scroll exit checked on desktop, tablet and phone.
+- Complete: Selected Work hanging-print ring with input-driven turns, drag tilt, opening/return, thumbnail photo transitions, liquid light/dark theme and device-only visitor photos; five sizes, pointer controls and reduced motion checked.
+- Complete: Matching metallic-rim black-glass tablet/phone menu with supplied colored AGURMAN logo; five sizes, service groups, booking links and nested contact popup checked.
+- Complete: Latest metallic-rim Liquid Glass Navbar; About Us and Events anchored beneath their triggers, Services centered beneath Services. Five screen sizes, compact menus and contact popup checked.
+- Complete: Refreshed preview server and reverified current glass navigation and loaded hero background at six sizes.
+- Complete: Removed team-card reveal instruction; keyboard reveal controls checked.
+- Complete: Amber Dawson’s supplied excerpt and Katerina Kautska added; five-second rotation, pause/manual controls, text fit and independent video checked.
+- Complete: Supplied dark wall/wood hero background and larger photographer; one-window layout checked at six sizes.
+- Complete: Aligned black LiquidGlassNavbar with rounded rim and pointer reflection; dropdowns, compact menu and contact popup checked at six sizes.
+- Complete: Black header with supplied About Us, Events and two-column Services dropdowns, section links, Contact Us popup and Free Consultation; desktop, tablet and phone navigation checked.
+- Complete: Service-card text starts beneath the number instead of leaving a large blank gap; clearer body/list sizes and full service lists retained.
+- Complete: Black Liquid Glass Footer treatment with metallic rim, compact link columns, supplied details and bottom name glow; three sizes and contact popup checked.
+- Complete: Supplied footer text, services, useful links, address and contact details added; entire footer/name area black. Three sizes, name glow, contact links and popup checked.
+- Complete: Rechecked Glow Footer source; faded-gradient name with cursor-following champagne spotlight and illuminated card edge. Complete name, pointer movement, reset and keyboard fallback checked at three sizes.
+- Complete: Photo-first service cards flip to complete service text on hover, tap and keyboard; three sizes and reduced motion checked.
+- Complete: Glow-inspired footer with agurman hover name, real navigation and contact links; three sizes and Back to top checked.
+- Complete: Latest billboard upload and more transparent white panel checked at three sizes.
+- Complete: Contact Us popup tested at three sizes; test submission saved, owner email sent, test row deleted and private access checked.
+- Complete: Booking actions now use the supplied December 2026 Calendly URL.
+- Complete: Opening status row removed; four shutter clicks scheduled and checked in a browser with audio permitted. Sound stays enabled, with interaction unlock for browsers that block autoplay.
+- Complete: Closing billboard section with frosted panel and supplied invitation; image, layouts and Contact Us destination checked.
+- Complete: Supplied Calendly link connected to Book a Call and consultation actions; destinations and new-tab navigation checked without booking an appointment.
+- Complete: Screen-filling horizontal portfolio with slim white border and uncropped portraits; scroll, final frame, viewer, reduced motion and three screen sizes checked.
+- Complete: Liquid-glass action buttons and small controls; glass appearance checked across hero, services, reviews, team and portfolio at three sizes.
+- Waiting on user: portraits for Akinelli Stevens, Gary Gurman and Efroim Gurman.
+- Waiting on user: complete Amber Dawson review text.
+- Complete: Selected Work turns only once it fills the screen; every homepage section title shares one size.
