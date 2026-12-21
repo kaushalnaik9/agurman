@@ -55,7 +55,7 @@ function cacheHtmlAtEdge(request: Request, response: Response): Response {
   if (!isPage) return response;
   const headers = new Headers(response.headers);
   headers.set("cache-control", "public, max-age=0, must-revalidate");
-  headers.set("netlify-cdn-cache-control", "public, durable, s-maxage=31536000, stale-while-revalidate=86400");
+  headers.set("netlify-cdn-cache-control", "public, durable, s-maxage=31536000");
   return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
 }
 
