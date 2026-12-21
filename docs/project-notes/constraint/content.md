@@ -4,7 +4,7 @@ description: Only real AGURMAN work and confirmed facts; which photos the openin
 type: constraint
 ---
 - Use only AGURMAN's own photos and video (from agurman.com or uploads); no stock or generated images in place of client work.
-- The opening uses four photos in order: fashion-gold-orange.png (gold/orange fashion portrait), portrait-veil.png (portrait under a veil), swimwear-floral.jpg, swimwear-portrait.jpg (uploaded as image.png, image-2.png, DSC05906-2.JPG, DSC05920-2.JPG). Keep the first two and append the latest two swimwear uploads.
+- The opening uses four photos in order: fashion-gold-orange.webp (gold/orange fashion portrait), portrait-veil.webp (portrait under a veil), swimwear-floral.jpg, swimwear-portrait.jpg (uploaded as image.png, image-2.png, DSC05906-2.JPG, DSC05920-2.JPG). Keep the first two and append the latest two swimwear uploads.
 - The photographer image is the user's uploaded monochrome photo of him behind the Canon lens; use it exactly, unaltered, and show it as soon as the site loads.
 - Never invent statistics, testimonials, client names or experience claims; use what agurman.com states.
 - Every page needs a clear path to a project enquiry.
