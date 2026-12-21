@@ -44,6 +44,21 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+// The pages hold no per-visitor data, so let Netlify's CDN keep the rendered HTML close to the
+// visitor instead of running the server function on every visit. Netlify clears this cache on
+// every deploy. Browsers still revalidate (max-age=0), so a new deploy shows at once.
+function cacheHtmlAtEdge(request: Request, response: Response): Response {
+  const isPage =
+    request.method === "GET" &&
+    response.status === 200 &&
+    (response.headers.get("content-type") ?? "").includes("text/html");
+  if (!isPage) return response;
+  const headers = new Headers(response.headers);
+  headers.set("cache-control", "public, max-age=0, must-revalidate");
+  headers.set("netlify-cdn-cache-control", "public, durable, s-maxage=31536000, stale-while-revalidate=86400");
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+}
+
 // Hosting compresses every response at the edge. Never compress a body (gzip, brotli,
 // CompressionStream) or set content-encoding here or in a server route: the body gets encoded
 // twice and renders garbled.
@@ -52,7 +67,7 @@ export default {
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      return cacheHtmlAtEdge(request, await normalizeCatastrophicSsrResponse(response));
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {
